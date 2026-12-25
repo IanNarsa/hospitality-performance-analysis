@@ -26,7 +26,7 @@ Independent portfolio project using simulated data only. ARDEN HOTEL is a fictio
 ## Detailed Analysis & Findings
 
 - **Full Technical Analysis:** All data quality checks (missing values & IQR outliers), occupancy and revenue trend visualizations, budget variance analysis, expense volatility (CV), correlation tests, 12-month scenario projections, and statistical audit details are documented in [exploratory_data_analysis.ipynb](./exploratory_data_analysis.ipynb).
-- **Executive Insights & Presentation Deck:** For the executive summary, key business insights, and strategic recommendations, view the presentation deck: **[Presentation Deck)](https://canva.link/yqg0lugfrvizo79)**.
+- **Executive Insights & Presentation Deck:** For the executive summary, key business insights, and strategic recommendations, view the presentation deck: **[Presentation Deck](https://canva.link/yqg0lugfrvizo79)**.
 
 ## PostgreSQL Setup
 
