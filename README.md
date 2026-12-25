@@ -17,7 +17,7 @@ Independent portfolio project using simulated data only. ARDEN HOTEL is a fictio
 - **Business Context & Objectives:** [Business Scenario.md](./Business%20Scenario.md)
 - **Data Dictionary & Schema:** [Metadata.md](./Metadata.md)
 - **Detailed Exploratory & Statistical Analysis:** [exploratory_data_analysis.ipynb](./exploratory_data_analysis.ipynb)
-- **Financial Model:** [arden_operating_financial_model.xlsx](./arden_operating_financial_model.xlsx)
+- **Financial Model:** [arden_operating_financial_model.xlsx]([./arden_operating_financial_model.xlsx](https://docs.google.com/spreadsheets/d/1hhUMsimRVUxFp7ZyO5r-FnA-H8-fIQpi/edit?usp=sharing&ouid=100734389742048214434&rtpof=true&sd=true))
 - **SQL Scripts:**
   - [01_database_setup_postgresql.sql](./01_database_setup_postgresql.sql)
   - [02_data_validation_postgresql.sql](./02_data_validation_postgresql.sql)
